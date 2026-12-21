@@ -2,9 +2,9 @@
 
 This repository is the companion repository for the manuscript:
 
-**A Slot-Indexed Hierarchical Colored Petri Net Framework for Invariant-Based Execution and Auditing of AI-Assisted Smart-Grid Control**
+**Hierarchical Colored Petri Nets for Runtime Assurance of Intelligent Supervisory Control**
 
-prepared for submission to **Computing and Informatics**.
+prepared for **Systems Engineering (Wiley/INCOSE)**. The scientific contribution is a model-based systems engineering methodology for executable authorization, formal assurance, trace reconciliation and evidence admission; the smart grid is the application case study.
 
 ## Interactive SI-HCPN Observatory
 
@@ -99,9 +99,19 @@ This public repository provides:
 - the GitHub Pages deployment workflow;
 - access to the execution demonstration through the repository's [Releases](https://github.com/nmessaoudi-icosi/CAI/releases).
 
-The complete reproducibility package is not publicly deposited at this stage.
+### Manuscript research artifact inventory
 
-It can be provided to the **editor and reviewers upon request during peer review** and can be added to this repository if requested as part of the editorial evaluation process.
+The [research-artifacts/](research-artifacts/README.md) directory now documents three curated evidence families:
+
+| Evidence | Documented material | Interpretation |
+| --- | --- | --- |
+| [Random Forest qualification](research-artifacts/random-forest/README.md) | 12-minute synthetic corpus, trained RF model, holdout predictions and diagnostic metrics | Reported holdout metrics match the manuscript |
+| [Action-Value policy](research-artifacts/action-value/README.md) | Candidate terminal policy model and offline evaluation results | **Not yet verified as the exact experimental package supporting the manuscript** |
+| [SI-HCPN runtime evidence](research-artifacts/runtime-evidence/README.md) | Archived E3 (RF+AV), RF1 (RF-only), and R3 (reactive-only) execution histories | Terminal execution/accounting witnesses, not matched controller-performance experiments |
+
+**Availability as of 21 December 2026:** these scientific inventory pages are public, but the curated binary model files, datasets and runtime history files have **not yet been uploaded** to the repository or a dedicated release. No claim of public dataset deposit or end-to-end reproducibility should be inferred from these READMEs. Exact artifact links and SHA-256 checksums will be added after upload.
+
+The Observatory's demo records are separate from the manuscript's experimental data. Unavailable or unvalidated KPIs are **N/A**; terminal output differences alone do not justify a controller ranking.
 
 ---
 
